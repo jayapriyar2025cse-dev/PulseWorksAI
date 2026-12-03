@@ -1,0 +1,255 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1300px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+h2{
+  margin-left:-75%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.cont{
+  display: flex;
+  justify-content:start;
+  gap:15px;
+  margin-left:20px;
+  align-content: start;
+}
+.boxes{
+  height:250px;
+  width:180px;
+  background-color:lightgrey;
+  border-radius:5px;
+  overflow: hidden;
+  display: flex;
+}
+.card2 .boxes {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+img{
+  border-radius:5px;
+    object-fit: contain;
+  height:99%;
+  width:100%;
+  
+}
+.cont p {
+    margin: 8px 0;
+    margin-left:-20%
+}
+
+.offer {
+     font-size:17px;
+    color: blue;
+}
+
+.deal {
+  font-size:15px;
+  color: green;
+}
+
+del {
+    color: gray;
+}
+.more {
+    color: blue;
+    text-decoration: none;
+    cursor: pointer;
+}
+.deal a {
+    color: blue;
+    text-decoration: none;
+    cursor: pointer;
+}
+.p{
+  font-size:15px;
+  margin-left:-20%
+}
+.boxes + p {
+    margin-top: 8px;
+}
+
+.card p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+.deal {
+    margin-bottom: 0;
+}
+.title{
+  font-size:15px;
+  margin-left:-90%;
+}
+.title,
+.p,
+.offer,
+.deal {
+  text-align: left;
+    margin-left:0  !important;
+    padding: 0 !important;
+    line-height: 1.0;
+}
+
+.ban {
+    width: 100%;
+    height: 650px;
+    margin: 30px auto;
+    border-radius:20px;
+    background-image: url("./ban.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+    position: relative;
+    box-sizing: border-box;
+    display:flex;
+}
+
+.banner-cards {
+    height: 90%;
+    display: flex;
+    gap: 20px;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.banner {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.banner .boxes {
+    width: 100%;
+    height: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+.h{
+  justify-content: start;
+  color:white;
+}
+.brand{
+  display: flex;
+  justify-content:start;
+  gap:25px;
+  margin-bottom:20px;
+}
+spot{
+   height:100px;
+   width:350px;
+   object-fit:cover;
+}
