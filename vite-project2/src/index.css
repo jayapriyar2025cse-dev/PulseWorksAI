@@ -1,0 +1,400 @@
+
+body{
+  background-color:black;
+  color:white;
+}
+.food{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.foodbox{
+  height:600px;
+  width:380px;
+  background: #d4d072;
+background: linear-gradient(90deg, rgba(212, 208, 114, 1) 8%, rgba(230, 211, 211, 1) 51%, rgba(252, 176, 69, 1) 100%);
+  margin-top:10px;
+  border-radius: 5%;
+  box-sizing: border-box;
+  box-shadow:#fff;
+  text-align: center;
+  margin-right:30px;
+}
+
+.name{
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  margin:35px;
+  font-style:oblique;
+  color:#1f2028;
+  font-weight :bold;
+}
+.images{
+  height:250px;
+  width:100%;
+  margin-top:-20px;
+}
+h3{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size:20px;
+  font-weight:bold;
+  color:black;
+  margin-bottom:7px;
+}
+p{
+  
+  justify-content:center;
+}
+h4{
+  line-height:1.5%;
+  color:#08060d;
+  font-size:17px;
+}
+.pro{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+.probox{
+  height:600px;
+  width:350px;
+ background: #9e9b9b;
+ background: radial-gradient(circle, rgba(158, 155, 155, 1) 0%, rgba(9, 49, 94, 1) 98%);
+  text-align: center;
+  margin-right:30px;
+  line-height:60.0%;
+  border-radius:8px;
+}
+h2{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align:center;
+  color:white;
+  line-height: 1.5;
+  margin-bottom: 5px;
+  margin-left:10px;
+  margin-right: 0px;
+}
+img{
+  margin-top:20px;
+  height:250px;
+  width:90%;
+  border-radius:8px;
+}
+h3{
+   color:black;
+   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mid{
+  margin-top:100px;
+  margin-left:530px;
+  color:white;
+  font-size:50px;
+}
+header{
+  height:50px;
+  width:85%;
+  background-color:mediumorchid;
+  margin-left:8%;
+  border-radius:50px;
+  font-weight:bold;
+}
+ul{
+  display:flex;
+  gap:100px;
+  justify-content: center;
+  align-items: center;
+  font-size:25px;
+  list-style-type:none;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding:5px;
+}
+a{
+  text-decoration: none;
+  color:black;
+}
+h1{
+  justify-content: center;
+  margin-left:680px;
+}
+
+/*Register css*/
+#register{
+  background-color: #fff;
+  margin-top:70px;
+  margin-left:550px;
+   width:450px;
+  height:500px;
+  border-radius: 4%;
+}
+#register h1{
+  color:black;
+  margin-left:150px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top:20px;
+}
+#register label{
+  margin-left:30px;
+}
+#register input{
+  margin-left:30px;
+}
+#register button{
+  margin-left:30px;
+}
+/* Register Password Container */
+#register .password-container {
+    display: flex;
+    align-items: center;
+    width: 308px;
+    height: 35px;
+    margin-left: 30px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Register Password Input */
+#register .password-container input {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    height: 100%;
+    margin: 0;
+    padding: 5px 10px;
+    border: none;
+    outline: none;
+    background: white;
+    box-sizing: border-box;
+}
+
+/* Register Eye Button */
+#register .password-container .password-eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+}
+.forgot-box{
+    background-color: white;
+    width:400px;
+    height:450px;
+    margin-top: 100px;
+    margin-left: 550px;
+   border-radius:5%;
+}
+.forgot-box h1{
+  color:darkgreen;
+  margin-left:150px;
+  padding-top: 30px;
+}
+form{
+  justify-content: center;
+  align-items: center;
+  margin-left:45px;
+}
+button{
+   margin-top:5px;
+   height:30px;
+   width:308px;
+   background-color:green;
+}
+.msg{
+  margin-left:40px;
+  color:#08060d;
+}
+label{
+  font-size:20px;
+  color:darkgreen;
+}
+input{
+  height:30px;
+  width:300px;
+}
+.login{
+  font-size:20px;
+  margin-left:-33px;
+  color:darkblue;
+  margin-bottom:12px;
+  
+}
+.createacc{
+  color:black;
+  margin-left:50px;
+}
+.password-container {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    height: 35px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.password-container input {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    height: 100%;
+    padding: 5px 10px;
+    border: none;
+    outline: none;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.password-container input:focus {
+    background-color: white;
+    outline: none;
+}
+
+.password-container .password-eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.password-container .password-eye:hover {
+    background-color: white;
+}
+.gal{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap:25px;
+}
+
+.galbox{
+   height:380px;
+   width:400px;
+   background-color:sandybrown;
+   border:double;
+   border-width:4px;
+   border-color:black;
+   border-radius:5%;
+
+}
+.pic{
+  margin-left:20px;
+  
+}
+ .pictitle{
+    text-align: center;
+    margin:10px;
+    font-weight:bolder;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:black;
+ }
+ .reglink{
+    color:blue;
+ }
+ #forgetPass{
+  background-color: #fff;
+  height:400px;
+  width:400px;
+  margin-left:560px;
+  border-radius:4%;
+ }
+.forgot {
+    margin-left:0%;
+}
+
+.forgot a {
+    color: blue;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.forgot a:hover {
+    text-decoration: underline;
+    color: darkblue;
+}
+.titleforgetpass{
+  text-align: center;
+  margin-top:50px;
+  margin-right:120px;
+  color:greenyellow;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-left: 90px;
+  margin-bottom:40px;
+  font-size:30px;
+}
+#titleforget h3{
+  margin-left:-200px;
+  color:black;
+  text-align: center;
+}
+#titleforgetpass{
+  color:darkblue;
+   text-align: center;
+   margin-right:20px;
+   padding-top:30px;
+   margin-bottom:20px;
+  
+}
+ /* Forgot Password Container */
+.password-container {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    height: 35px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Password Input */
+.password-container input {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    height: 100%;
+    margin: 0;
+    padding: 5px 10px;
+    border: none;
+    outline: none;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+/* Eye Icon Button */
+.password-container .password-eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
